@@ -114,7 +114,7 @@ reportUnknownVariableType = false
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
-asyncio_mode = "auto"
+# asyncio_mode = "auto"
 addopts = [
     "--strict-markers",
     "--strict-config",
